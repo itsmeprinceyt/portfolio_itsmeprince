@@ -1,7 +1,11 @@
+import PageWrapper from './PageWrapper';
+
 export default function Loader() {
     return (
-        <div className="w-full h-screen flex items-center justify-center text-lg font-medium text-gray-600">
-            Loading...
+        <PageWrapper>
+        <div className="flex flex-col items-center justify-center h-screen text-center p-4 text-white pointer-events-none">
+            <h1 className="text-xl font-bold mb-4 animate-pulse tracking-widest break-all">Loading . . .</h1>
         </div>
+        </PageWrapper>
     );
 }
